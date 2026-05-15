@@ -1,0 +1,11 @@
+on:
+push:
+build:
+runs-on:windows_latest
+steps:
+-name:checkout code
+users:actions/checkout@v4
+-name:setup python
+user:actions/checkout@v5
+-name:run python file
+run:python app.py
